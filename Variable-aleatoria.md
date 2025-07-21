@@ -149,7 +149,7 @@ Es por esta última propiedad que esta función se conoce como **función genera
 
 🎲 Ejemplo: f.g.m. de la distribución Binomial
 
-Sea $X \sim \text{Binomial}(n, p)$, es decir, la suma de $n$ ensayos de Bernoulli con probabilidad de éxito $p$. La función generadora de momentos es: 
+Sea $X \sim \text{Binomial}(n, p)$, es decir, la suma de $n$ ensayos de Bernoulli con probabilidad de éxito $p$. La función generadora de momentos es: [Ejemplo fgm binomial](https://github.com/BMSS-EAFIT-Courses/inference-statistic/blob/main/mgf_binomial.r)
 
 $M_X(t) = \mathbb{E}[e^{tX}] = (1 - p + p e^t)^n$
 
