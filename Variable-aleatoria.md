@@ -316,12 +316,13 @@ $$\mathrm{Var}(X)= \mathbb{E}(X^2) - \bigl(\mathbb{E}(X)\bigr)^2= \frac{(a + b)^
 
 ### Observación importante 
 Sea $X$ una v.a. con f.g.m. $M_X$ y sea $Y=aX+b$ una transformación lineal de $X$, entonces
-$$
-\begin{align}
+```latex
+\begin{aligned}
 f(x) &= x^2 + 2x + 1 \\
      &= (x + 1)^2
-\end{align}
-$$
+\end{aligned}
+```
+
 
 
 
