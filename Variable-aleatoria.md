@@ -372,6 +372,38 @@ $$
 
 para todo punto $x$ en el cual $F$ es continua.
 
+# Teorema de Laplace–Moivre
+
+Sea `X₁, X₂, ..., Xₙ` una sucesión de variables aleatorias **i.i.d.** con distribución `Bernoulli(p)`, donde `0 < p < 1`. Sea
+
+Sₙ = X₁ + X₂ + ... + Xₙ ∼ Binomial(n, p)
+
+
+y consideremos la variable tipificada:
+
+Zₙ = (Sₙ - n·p) / √(n·p·(1 - p))
+
+
+Entonces, cuando `n → ∞`, se tiene convergencia en distribución a una normal estándar:
+Zₙ ⇒ N(0, 1)
+
+
+es decir,
+
+lim_{n→∞} P(Zₙ ≤ z) = Φ(z)
+
+
+
+para todo `z ∈ ℝ`, donde `Φ(z)` es la función de distribución de la normal estándar.
+
+---
+
+## Demostración usando funciones generadoras de momentos (mgf)
+
+La mgf de `Sₙ ∼ Binomial(n, p)` es:
+
+M_{Sₙ}(t) = (1 - p + p·e^t)^n
+
 
 #### 1.2.5 Muestra aleatoria simple
 #### 1.2.6 Modelo paramétrico
