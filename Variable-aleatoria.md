@@ -374,7 +374,7 @@ para todo punto $x$ en el cual $F$ es continua.
 
 # Teorema de Laplace–Moivre
 
-Sea \( X_1, X_2, \ldots, X_n \) una sucesión de variables aleatorias **i.i.d.** con distribución \( \text{Bernoulli}(p) \), donde \( 0 < p < 1 \). Sea:
+Sea $X_1, X_2, \ldots, X_n$ una sucesión de variables aleatorias **i.i.d.** con distribución \( \text{Bernoulli}(p) \), donde \( 0 < p < 1 \). Sea:
 
 $$
 S_n = X_1 + X_2 + \cdots + X_n \sim \text{Binomial}(n, p)
@@ -443,10 +443,7 @@ $$
 
 Usamos que $\log(1 + x) \approx x - \frac{x^2}{2} + \cdots$ para $x \approx 0$:
 
-$$
-\log M_{Z_n}(t) \approx -t \cdot \frac{np}{\sqrt{np(1 - p)}}
-+ n \left( \frac{pt}{\sqrt{np(1 - p)}} + \frac{pt^2}{2np(1 - p)} \right)
-$$
+$$\log M_{Z_n}(t) \approx -t \cdot \frac{np}{\sqrt{np(1 - p)}}+ n \left( \frac{pt}{\sqrt{np(1 - p)}} + \frac{pt^2}{2np(1 - p)} \right)$$
 
 Simplificamos:
 
