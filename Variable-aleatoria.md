@@ -429,7 +429,7 @@ $$
 
 ### Aproximación por series de Taylor
 
-Expandimos \( e^{t / \sqrt{np(1 - p)}} \) para \( n \) grande:
+Expandimos  $e^{t / \sqrt{np(1 - p)}}$ para $n$ grande:
 
 $$
 e^{t / \sqrt{np(1 - p)}} = 1 + \frac{t}{\sqrt{np(1 - p)}} + \frac{t^2}{2np(1 - p)} + \cdots
@@ -441,12 +441,12 @@ $$
 1 - p + p e^{t / \sqrt{np(1 - p)}} \approx 1 + \frac{pt}{\sqrt{np(1 - p)}} + \frac{pt^2}{2np(1 - p)} + \cdots
 $$
 
-Usamos que \( \log(1 + x) \approx x - \frac{x^2}{2} + \cdots \) para \( x \approx 0 \):
+Usamos que $\log(1 + x) \approx x - \frac{x^2}{2} + \cdots$ para $x \approx 0$:
 
-\[
+$$
 \log M_{Z_n}(t) \approx -t \cdot \frac{np}{\sqrt{np(1 - p)}}
 + n \left( \frac{pt}{\sqrt{np(1 - p)}} + \frac{pt^2}{2np(1 - p)} \right)
-\]
+$$
 
 Simplificamos:
 
@@ -472,7 +472,7 @@ $$
 
 ## Conclusión
 
-Como \( e^{t^2/2} \) es la mgf de \( \mathcal{N}(0, 1) \), y por el teorema de unicidad de la función generadora de momentos:
+Como $e^{t^2/2}$ es la mgf de $\mathcal{N}(0, 1)$, y por el teorema de unicidad de la función generadora de momentos:
 
 $$
 Z_n \xrightarrow{d} \mathcal{N}(0, 1)
