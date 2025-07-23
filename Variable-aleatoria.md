@@ -374,35 +374,111 @@ para todo punto $x$ en el cual $F$ es continua.
 
 # Teorema de Laplace–Moivre
 
-Sea `X₁, X₂, ..., Xₙ` una sucesión de variables aleatorias **i.i.d.** con distribución `Bernoulli(p)`, donde `0 < p < 1`. Sea
+Sea \( X_1, X_2, \ldots, X_n \) una sucesión de variables aleatorias **i.i.d.** con distribución \( \text{Bernoulli}(p) \), donde \( 0 < p < 1 \). Sea:
 
-Sₙ = X₁ + X₂ + ... + Xₙ ∼ Binomial(n, p)
-
+$$
+S_n = X_1 + X_2 + \cdots + X_n \sim \text{Binomial}(n, p)
+$$
 
 y consideremos la variable tipificada:
 
-Zₙ = (Sₙ - n·p) / √(n·p·(1 - p))
+$$
+Z_n = \frac{S_n - np}{\sqrt{np(1 - p)}}
+$$
 
+Entonces, cuando \( n \to \infty \), se tiene convergencia en distribución a una normal estándar:
 
-Entonces, cuando `n → ∞`, se tiene convergencia en distribución a una normal estándar:
-Zₙ ⇒ N(0, 1)
-
+$$
+Z_n \xrightarrow{d} \mathcal{N}(0, 1)
+$$
 
 es decir,
 
-lim_{n→∞} P(Zₙ ≤ z) = Φ(z)
+$$
+\lim_{n \to \infty} \mathbb{P}(Z_n \leq z) = \Phi(z), \quad \text{para todo } z \in \mathbb{R}
+$$
 
-
-
-para todo `z ∈ ℝ`, donde `Φ(z)` es la función de distribución de la normal estándar.
+donde \( \Phi(z) \) es la función de distribución acumulada de la normal estándar.
 
 ---
 
-## Demostración usando funciones generadoras de momentos (mgf)
+## Demostración usando funciones generadoras de momentos
 
-La mgf de `Sₙ ∼ Binomial(n, p)` es:
+La función generadora de momentos (mgf) de \( S_n \sim \text{Binomial}(n, p) \) es:
 
-M_{Sₙ}(t) = (1 - p + p·e^t)^n
+$$
+M_{S_n}(t) = \left(1 - p + p e^t\right)^n
+$$
+
+Queremos obtener la mgf de la variable tipificada \( Z_n \). Usamos la propiedad de cambio de variable de la mgf:
+
+$$
+M_{Z_n}(t) = \mathbb{E}\left[ e^{t Z_n} \right]
+= \mathbb{E}\left[ e^{t \cdot \frac{S_n - np}{\sqrt{np(1 - p)}}} \right]
+= e^{-t \cdot \frac{np}{\sqrt{np(1 - p)}}} \cdot M_{S_n}\left( \frac{t}{\sqrt{np(1 - p)}} \right)
+$$
+
+Sustituimos la mgf de \( S_n \):
+
+$$
+M_{Z_n}(t) = \exp\left( -t \cdot \frac{np}{\sqrt{np(1 - p)}} \right)
+\cdot \left( 1 - p + p e^{t / \sqrt{np(1 - p)}} \right)^n
+$$
+
+---
+
+### Aproximación por series de Taylor
+
+Expandimos \( e^{t / \sqrt{np(1 - p)}} \) para \( n \) grande:
+
+$$
+e^{t / \sqrt{np(1 - p)}} = 1 + \frac{t}{\sqrt{np(1 - p)}} + \frac{t^2}{2np(1 - p)} + \cdots
+$$
+
+Entonces:
+
+$$
+1 - p + p e^{t / \sqrt{np(1 - p)}} \approx 1 + \frac{pt}{\sqrt{np(1 - p)}} + \frac{pt^2}{2np(1 - p)} + \cdots
+$$
+
+Usamos que \( \log(1 + x) \approx x - \frac{x^2}{2} + \cdots \) para \( x \approx 0 \):
+
+\[
+\log M_{Z_n}(t) \approx -t \cdot \frac{np}{\sqrt{np(1 - p)}}
++ n \left( \frac{pt}{\sqrt{np(1 - p)}} + \frac{pt^2}{2np(1 - p)} \right)
+\]
+
+Simplificamos:
+
+- El término lineal se cancela:
+
+$$
+-t \cdot \frac{np}{\sqrt{np(1 - p)}} + n \cdot \frac{pt}{\sqrt{np(1 - p)}} = 0
+$$
+
+- Queda:
+
+$$
+\log M_{Z_n}(t) \to \frac{t^2}{2}, \quad \text{cuando } n \to \infty
+$$
+
+Por tanto:
+
+$$
+M_{Z_n}(t) \to e^{t^2 / 2}
+$$
+
+---
+
+## Conclusión
+
+Como \( e^{t^2/2} \) es la mgf de \( \mathcal{N}(0, 1) \), y por el teorema de unicidad de la función generadora de momentos:
+
+$$
+Z_n \xrightarrow{d} \mathcal{N}(0, 1)
+$$
+
+Esto concluye la demostración del **Teorema de Laplace–Moivre** utilizando funciones generadoras de momentos.
 
 
 #### 1.2.5 Muestra aleatoria simple
