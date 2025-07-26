@@ -489,11 +489,12 @@ Si definimos un nuevo experimento consistente en elegir una muestra aleatoria de
 Usualmente la ley de probabilidad de una variable aleatoria se supone perteneciente a un modelo matemático que depende sólo de un número finito de parámetros:
 	$f_X \in\{f(x|\theta):\theta \in \Theta \subseteq \mathbb{R}^k\}$.
 	Escribiremos alternativamente $f(x;\theta)$, $f(x|\theta)$ o $f_\theta(x)$.
-	**Definición**
+  
+**Definición**
 		El conjunto de distribuciones dadas por $f_\theta(x)$, $\theta \in \Theta$ se llama familia paramétrica de distribuciones. $\Theta$ es el conjunto de parámetros.
 	
 
-  **Definición**
+**Definición**
 	La correspondiente distribución conjunta de una muestra aleatoria simple de $X$ viene dada por la función de densidad (o función de masa de probabilidad, según el caso)
 
 $$f_{\textsubtilde{X}}(\textsubtilde{x}|\theta)=\prod_{i=1}^{n}f_{\theta}(x_i)$$
