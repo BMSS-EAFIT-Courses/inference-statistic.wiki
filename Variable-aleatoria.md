@@ -514,4 +514,5 @@ $$T(X_1 , \ldots, X_n)=\left(\sum_{i=1}^{n}X_i,\sum_{i=1}^{n}(X_i-\bar{X})^2\rig
 $$T(X_1 , \ldots, X_n)=\left(\min\{X_1 , \ldots, X_n\},\sum_{i=1}^{n}X_i,\sum_{i=1}^{n}(X_i-\bar{X})^2\right),$$
 $$T(X_1 , \ldots, X_n)= (X_1 , \ldots, X_n)$$
 
+<span style="text-decoration: overline;">X</span>, <span style="text-decoration: overline;">X</span> + 3
 
