@@ -13,22 +13,21 @@ Los resultados de un experimento aleatorio no son analizados “en bruto”, sin
 
 En todo estudio estadístico partimos de un **experimento aleatorio** cuyo conjunto de resultados posibles se denomina **espacio muestral** Ω. Para cuantificar dichos resultados definimos las siguientes estructuras:
 
-## Definición: Variables Aleatorias
+# Definición: Variables Aleatorias
 Sea $(\Omega,\mathcal{A},P)$ un espacio de probabilidad. Una **variable aleatoria** es una función $X\colon (\Omega,\mathcal{A})\;\longrightarrow\; (\mathbb{R},\mathcal{B}),$ tal que para todo $B\in\mathcal{B}$ (la $\sigma$-álgebra de Borel en ℝ),  $X^{-1}(B)\;=\;\{\omega\in\Omega : X(\omega)\in B\}\;\in\;\mathcal{A}.$
 
 - Si el espacio muestral Ω es **finito o numerable**, diremos que es un espacio **discreto** y las variables aleatorias asociadas al experimento normalmente estarán definidas como $X\colon \Omega \;\longrightarrow\; \mathbb{Z}.$
 - Si $\Omega$ es **no numerable**, entonces diremos que es un espacio **continuo** y $X\colon \Omega \;\longrightarrow\; \mathbb{R}.$
 ---
 
-## Definición: Vector aleatorio
+# Definición: Vector aleatorio
 
 Un **vector aleatorio** de dimensión $n$ es $\mathbf{X} = (X_1,\dots,X_n)\colon(\Omega,\mathcal{A})\longrightarrow(\mathbb{R}^n,\mathcal{B}^n),$ donde cada componente $X_i$ es variable aleatoria y $\mathcal{B}^n$ la $\sigma$-álgebra de Borel en ℝⁿ.
 
 ---
 
-## Ejemplos
-
-### Lanzamiento de dos monedas
+# Ejemplos
+  # Lanzamiento de dos monedas
 
 Sea $\Omega = \{\,CC,\;C-,\;-C,\;--\},  $ donde $C$ = “cara” y $-$ = “cruz”. Podemos definir:  
 $X_1(\omega) = \text{número de caras en }\omega.$
@@ -37,12 +36,12 @@ $X_3(\omega) = \bigl(X_1(\omega)\bigr)^2.$
 
 Entonces $(X_1,X_2,X_3)$ es un vector aleatorio de dimensión 3.
 
-### Tiempos de servicio en un servidor
+  # Tiempos de servicio en un servidor
 
 Sean $T_i$ los tiempos de servicio (en segundos) de las peticiones $i=1,2,3$. Definimos  
 $\mathbf{T}=(T_1,T_2,T_3),\quad S = T_1 + T_2 + T_3,\quad M = \max\{T_1,T_2,T_3\}.$
 
-### Lecturas de sensores en red distribuida
+  # Lecturas de sensores en red distribuida
 
 En tres nodos $i=1,2,3$ medimos temperatura $X_{i,1}$, presión $X_{i,2}$ y humedad $X_{i,3}$. El vector global es $\mathbf{X} = (X_{1,1},X_{1,2},X_{1,3},\,X_{2,1},\dots,X_{3,3}) \in \mathbb{R}^9.$
 
@@ -52,7 +51,8 @@ Con estas definiciones rigurosas disponemos ya de los objetos básicos para, en 
 
 
 #### 1.2.2 Distribución de una variable aleatoria. Funciones de distribución, de probabilidad y de densidad
-# Distribución de una Variable Aleatoria
+  
+  # Distribución de una Variable Aleatoria
 
 La realización de un experimento aleatorio da lugar a un resultado $\omega\in\Omega$ que es aleatorio. Por lo tanto, $X(\omega)$ es un valor de $\mathbb{R}$ también aleatorio. Es decir, la variable aleatoria $X$ induce una medida de probabilidad en $\mathbb{R}$. A esa medida de probabilidad se le llama **distribución de $X$** o **ley de $X$**. Una de las formas de caracterizar la distribución de una variable aleatoria es dar su función de distribución $F_X$, que está definida así:
 
@@ -187,20 +187,20 @@ plot(t_vals, mgf_vals, type = "l", lwd = 2,
 grid()
 ``` </pre>
 
-## ❓ Preguntas guía sobre la gráfica de la función generadora de momentos
+  # ❓ Preguntas guía sobre la gráfica de la función generadora de momentos
 
-### 📌 ¿Qué representa la gráfica de la f.g.m. $M_X(t)$?
+  # 📌 ¿Qué representa la gráfica de la f.g.m. $M_X(t)$?
 
 La gráfica muestra cómo evoluciona el valor esperado de $e^{tX}$ cuando $t$ varía. Esta función codifica **todos los momentos de la variable aleatoria** $X$, y por tanto, contiene información completa sobre su distribución (si existe un entorno donde la f.g.m. es finita).
 
 ---
 
-### 🧭 ¿Qué se observa en la f.g.m. de una distribución Binomial?
+  # 🧭 ¿Qué se observa en la f.g.m. de una distribución Binomial?
 <img width="480" height="480" alt="mgf_binomial" src="https://github.com/user-attachments/assets/8524edee-0b5c-4938-a9e8-8af0e8c5840c" />
 
 ![Gráfica MGF Binomial]
 
-#### Preguntas y respuestas
+  # Preguntas y respuestas
 
 - **¿Cómo es el comportamiento de la f.g.m. cerca de $t = 0$?**
 
@@ -222,12 +222,12 @@ La gráfica muestra cómo evoluciona el valor esperado de $e^{tX}$ cuando $t$ va
 
 ---
 
-### 📈 ¿Cómo se comporta la f.g.m. para la Normal Estándar?
+  # 📈 ¿Cómo se comporta la f.g.m. para la Normal Estándar?
 <img width="480" height="480" alt="mgf_normal" src="https://github.com/user-attachments/assets/e877129d-4235-42d9-baff-7f29d3afc4a7" />
 
 ![Gráfica MGF Normal]
 
-#### Preguntas y respuestas
+  # Preguntas y respuestas
 
 - **¿Por qué es simétrica respecto al eje $ t = 0 $?**
 
@@ -251,14 +251,14 @@ La gráfica muestra cómo evoluciona el valor esperado de $e^{tX}$ cuando $t$ va
 
 ---
 
-### 🧠 Conclusión 
+  # 🧠 Conclusión 
 
 Estas gráficas te permiten **visualizar la información estadística codificada en una variable aleatoria**. La f.g.m. no es solo una herramienta algebraica para obtener momentos, sino una forma poderosa de describir el comportamiento global de la variable.
 
 > **¿Qué pasa si dos variables tienen la misma f.g.m.?**  
 > ¡Tienen la misma distribución! (si la f.g.m. está definida en un entorno de 0).
 
-## Ejemplo: Distribución uniforme $U(a,b)$
+  # Ejemplo: Distribución uniforme $U(a,b)$
 
 Si 
 $$X \sim U(a,b),$$  
@@ -308,20 +308,20 @@ En particular:
 -  $$M'(0)= \frac{b^2 - a^2}{2\,(b - a)}= \frac{a + b}{2},$$
   que coincide con $\mathbb{E}(X)$.
 
--  $$M''(0)= \frac{b^3 - a^3}{3\,(b - a)}= \frac{a + a b + b^2}{3},$$
+-  $$M''(0)= \frac{b^3 - a^3}{3\,(b - a)}= \frac{a^2 + a b + b^2}{3},$$
 
 y un cálculo directo muestra que la varianza es
 
 $$\mathrm{Var}(X)= \mathbb{E}(X^2) - \bigl(\mathbb{E}(X)\bigr)^2= \frac{(a + b)^2}{12}.$$
 
-### Observación importante 
+  # Observación importante 
 Sea $X$ una v.a. con f.g.m. $M_X$ y sea $Y=aX+b$ una transformación lineal de $X$, entonces
 
 $$M_Y(t)=E(e^{tY})=E(e^{t(aX+b)})=E(e^{taX}e^{tb})=e^{tb}E(e^{taX})=e^{tb}M_X(at)$$
 
 
 
-### Teorema 5.1
+  # Teorema (fgm de suma de v.a.s)
 
 Si $X$ tiene función generadora de momentos $M(t)$ que está definida en un entorno $(-a,a)$ de 0, entonces $M(t)$ caracteriza a la distribución de $X$; es decir, si otra variable $Y$ tiene la misma función generadora de momentos, las distribuciones de $X$ e $Y$ coinciden.
 
@@ -354,7 +354,7 @@ La función generadora de momentos resulta particularmente útil cuando consider
 
 ---
 
-### Teorema 5.2 (de Continuidad)
+  # Teorema (de Continuidad)
 
 Sea $F_n(x)$, $n\ge1$, una sucesión de funciones de distribución con funciones generadoras de momentos respectivas $M_n(t)$, definidas en $|t|<b$. Supongamos que cuando $n\to\infty$,
 
@@ -372,7 +372,7 @@ $$
 
 para todo punto $x$ en el cual $F$ es continua.
 
-# Teorema de Laplace–Moivre
+  # Teorema de Laplace–Moivre
 
 Sea $X_1, X_2, \ldots, X_n$ una sucesión de variables aleatorias **i.i.d.** con distribución \( \text{Bernoulli}(p) \), donde \( 0 < p < 1 \). Sea:
 
@@ -402,9 +402,9 @@ donde \( \Phi(z) \) es la función de distribución acumulada de la normal está
 
 ---
 
-## Demostración usando funciones generadoras de momentos
+  # Demostración usando funciones generadoras de momentos
 
-La función generadora de momentos (mgf) de \( S_n \sim \text{Binomial}(n, p) \) es:
+La función generadora de momentos (mgf) de $S_n \sim \text{Binomial}(n, p)$ es:
 
 $$
 M_{S_n}(t) = \left(1 - p + p e^t\right)^n
@@ -427,7 +427,7 @@ $$
 
 ---
 
-### Aproximación por series de Taylor
+  # Aproximación por series de Taylor
 
 Expandimos  $e^{t / \sqrt{np(1 - p)}}$ para $n$ grande:
 
@@ -467,7 +467,7 @@ $$
 
 ---
 
-## Conclusión
+  # Conclusión
 
 Como $e^{t^2/2}$ es la mgf de $\mathcal{N}(0, 1)$, y por el teorema de unicidad de la función generadora de momentos:
 
