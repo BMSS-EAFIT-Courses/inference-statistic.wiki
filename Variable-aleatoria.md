@@ -505,3 +505,14 @@ A esta función la llamaremos **función de verosimilitud** de la muestra $X_{\s
 	
 
 #### 1.2.7 Sumas de variables aleatorias
+Cuando se obtiene una muestra aleatoria simple $X_{1},X_{2},\ldots,X_{n}$ normalmente se calculan a partir de ellas cantidades que resumen los valores observados. Cualquiera de estos resúmenes se puede expresar como una función $T(x_1,\ldots,x_n)$ definida en el espacio $\mathcal{X}^n\subseteq\mathbb{R}^n$ donde están las imágenes del vector $(X_{1},X_{2},\ldots,X_{n})$.
+
+Esta función $T$ puede devolver valores de $\mathbb{R}$, $\mathbb{R}^2$ o, en general, $\mathbb{R}^k$.
+
+$$T(X_1 , \ldots, X_n)=\sum_{i=1}^{n}X_i,\ \
+			\bar{X},\ \ 
+			\bar{X}+3,\ \ 
+			\min\{X_1 , \ldots, X_n\},\\ 
+			&T(X_1 , \ldots, X_n)=\left(\sum_{i=1}^{n}X_i,\sum_{i=1}^{n}(X_i-\bar{X})^2\right),\\
+			&T(X_1 , \ldots, X_n)=\left(\min\{X_1 , \ldots, X_n\},\sum_{i=1}^{n}X_i,\sum_{i=1}^{n}(X_i-\bar{X})^2\right),\\ 
+			&T(X_1 , \ldots, X_n)= (X_1 , \ldots, X_n)$$
