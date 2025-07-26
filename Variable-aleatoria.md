@@ -479,26 +479,25 @@ Esto concluye la demostración del **Teorema de Laplace–Moivre** utilizando fu
 
 
 #### 1.2.5 Muestra aleatoria simple
-A un vector **X** $=(X_1 ,..., X_n)$ de v.a.i.i.d. con distribución igual a la de la variable aleatoria $X$ se le denomina también **muestra aleatoria simple** de $X$ (m.a.s de $X$).\\
+A un vector **X** $=(X_1 ,..., X_n)$ de v.a.i.i.d. con distribución igual a la de la variable aleatoria $X$ se le denomina también **muestra aleatoria simple** de $X$ (m.a.s de $X$).
 
-Esto responde al hecho siguiente. Supongamos que se desea estudiar la característica $X$ de los individuos de una población de tamaño infinito. Definimos el experimento consistente en elegir aleatoriamente un individuo de la población y llamamos $X$ al valor de la característica de interés en ese individuo. X es una variable aleatoria.\\
+Esto responde al hecho siguiente. Supongamos que se desea estudiar la característica $X$ de los individuos de una población de tamaño infinito. Definimos el experimento consistente en elegir aleatoriamente un individuo de la población y llamamos $X$ al valor de la característica de interés en ese individuo. X es una variable aleatoria.
 
-Si definimos un nuevo experimento consistente en elegir una muestra aleatoria de n individuos y se anota $X_i$, el
-	valor de la característica en el individuo i-ésimo, entonces $\textsubtilde{X} =(X_1 ,..., X_n)$ es una colección de n v.a.i.i.d. con distribución igual a la de la variable aleatoria $X$, es decir, $X_1 ,..., X_n$ es una m.a.s. de X.
+Si definimos un nuevo experimento consistente en elegir una muestra aleatoria de n individuos y se anota $X_i$, el valor de la característica en el individuo i-ésimo, entonces **X** $=(X_1 ,..., X_n)$ es una colección de n v.a.i.i.d. con distribución igual a la de la variable aleatoria $X$, es decir, $X_1 ,..., X_n$ es una m.a.s. de X.
+
 #### 1.2.6 Modelo paramétrico
 Usualmente la ley de probabilidad de una variable aleatoria se supone perteneciente a un modelo matemático que depende sólo de un número finito de parámetros:
-	\[f_X \in\{f(x|\theta):\theta \in \Theta \subseteq \mathbb{R}^k\}\].\\
-	Escribiremos alternativamente $f(x;\theta)$, $f(x|\theta)$ o $f_\theta(x)$.\\
-	\begin{defi}
+	$f_X \in\{f(x|\theta):\theta \in \Theta \subseteq \mathbb{R}^k\}$.
+	Escribiremos alternativamente $f(x;\theta)$, $f(x|\theta)$ o $f_\theta(x)$.
+	**Definición**
 		El conjunto de distribuciones dadas por $f_\theta(x)$, $\theta \in \Theta$ se llama familia paramétrica de distribuciones. $\Theta$ es el conjunto de parámetros.
-	\end{defi}
+	
 
-  	\begin{defi}
+  **Definición**
 	La correspondiente distribución conjunta de una muestra aleatoria simple de $X$ viene dada por la función de densidad (o función de masa de probabilidad, según el caso)
-\begin{align*}
-f_{\textsubtilde{X}}(\textsubtilde{x}|\theta)=\prod_{i=1}^{n}f_{\theta}(x_i)
-\end{align*}
-	A esta función la llamaremos \textcolor{red}{función de verosimilitud} de la muestra $X$. Utilizaremos este término para referirnos indistintamente a la función de densidad conjunta (si las variables aleatorias son continuas) o a la función de masa conjunta (si son discretas).
-	\end{defi}
+
+$$f_{\textsubtilde{X}}(\textsubtilde{x}|\theta)=\prod_{i=1}^{n}f_{\theta}(x_i)$$
+	A esta función la llamaremos **función de verosimilitud** de la muestra $X$. Utilizaremos este término para referirnos indistintamente a la función de densidad conjunta (si las variables aleatorias son continuas) o a la función de masa conjunta (si son discretas).
+	
 
 #### 1.2.7 Sumas de variables aleatorias
