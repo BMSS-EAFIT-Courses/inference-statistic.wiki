@@ -509,7 +509,11 @@ Cuando se obtiene una muestra aleatoria simple $X_{1},X_{2},\ldots,X_{n}$ normal
 
 Esta función $T$ puede devolver valores de $\mathbb{R}$, $\mathbb{R}^2$ o, en general, $\mathbb{R}^k$.
 
-$$T(X_1 , \ldots, X_n)=\sum_{i=1}^{n}X_i,\bar{X},\bar{X}+3, \min\{X_1 , \ldots, X_n\},$$ 
+$$T(X_1 , \ldots, X_n)=\sum_{i=1}^{n}X_i,\bar{X},\bar{X}+3, \min{X_1 , \ldots, X_n},$$ 
 $$T(X_1 , \ldots, X_n)=\left(\sum_{i=1}^{n}X_i,\sum_{i=1}^{n}(X_i-\bar{X})^2\right),$$
 $$T(X_1 , \ldots, X_n)=\left(\min\{X_1 , \ldots, X_n\},\sum_{i=1}^{n}X_i,\sum_{i=1}^{n}(X_i-\bar{X})^2\right),$$
 $$T(X_1 , \ldots, X_n)= (X_1 , \ldots, X_n)$$
+
+$$
+\bar{X},\quad \bar{X} + 3
+$$
