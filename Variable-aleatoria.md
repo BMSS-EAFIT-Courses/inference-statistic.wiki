@@ -497,7 +497,7 @@ Usualmente la ley de probabilidad de una variable aleatoria se supone pertenecie
 **Definición**
 	La correspondiente distribución conjunta de una muestra aleatoria simple de $X$ viene dada por la función de densidad (o función de masa de probabilidad, según el caso)
 
-$f_{\textsubtilde{X}}(\textsubtilde{x}|\theta)=\prod_{i=1}^{n}f_{\theta}(x_i)$
+$$f_{\tilde{X}}(\tilde{x} \mid \theta) = \prod_{i=1}^{n} f_{\theta}(x_i)$$
 
 	A esta función la llamaremos **función de verosimilitud** de la muestra $X$. Utilizaremos este término para referirnos indistintamente a la función de densidad conjunta (si las variables aleatorias son continuas) o a la función de masa conjunta (si son discretas).
 	
