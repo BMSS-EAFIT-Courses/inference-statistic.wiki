@@ -479,7 +479,7 @@ Esto concluye la demostración del **Teorema de Laplace–Moivre** utilizando fu
 
 
 #### 1.2.5 Muestra aleatoria simple
-A un vector **X** $=(X_1 ,..., X_n)$ de v.a.i.i.d. con distribución igual a la de la variable aleatoria $X$ se le denomina también $\textcolor{red}{muestra aleatoria simple}$ de $X$ (m.a.s de $X$).\\
+A un vector **X** $=(X_1 ,..., X_n)$ de v.a.i.i.d. con distribución igual a la de la variable aleatoria $X$ se le denomina también $\textcolor{red}{muestra}$ $\textcolor{red}{aleatoria}$ $\textcolor{red}{simple}$ de $X$ (m.a.s de $X$).\\
 
 Esto responde al hecho siguiente. Supongamos que se desea estudiar la característica $X$ de los individuos de una población de tamaño infinito. Definimos el experimento consistente en elegir aleatoriamente un individuo de la población y llamamos $X$ al valor de la característica de interés en ese individuo. X es una variable aleatoria.\\
 
